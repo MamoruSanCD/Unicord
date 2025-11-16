@@ -3,46 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Unicord - Página Inicial</title>
-
-  <!--
-    =====================================================================
-    Estilos CSS
-    =====================================================================
-  -->
-    <link rel="stylesheet" href="../css/style.css">
+  <title>Página Inicial</title>
+  <!-- Adicione seus links de CSS e scripts JS aqui -->
+   <link rel="stylesheet" href="../css/style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> 
+  <script src="../js/main.js"></script>
 </head>
-<body>
+<body class='dark'>
   <div class="container">
     <div class="header">
-      <h1>Unicord</h1>
+      <h1>MS</h1>
+      <h4>Criação e Desenvolvimento</h4>
     </div>
-    <div class="aside">
-      <h3 name="`btn_links`" id="txt" class="btn link">Links</h3>
-    </div>
+    <div class="aside"></div>
     <div class="main">
-      <div name="`Links`" class="ar_links">
-        <div class="Youtube" name="`Link_Yt">
-          <button class="btn Youtube">Youtube</button>
-          <div id="Youtube">
-            <p><a href="https://www.youtube.com/@MamoruSanGames">Link do Youtube</a></p>
-          </div>
+      <div class="BemVindo">
+        <h2>Bem Vindo a MS, sua central do entreterimento digital</h2>
+        <p><br>Aqui você vai encontrar muito conteúdo bacana e divertido dos meus dois canais e futuramente, muito mais entreterimento como jogos, chats, comunidades e lives exclusivas</p>
+      </div>
+      <div class="MamoruSanGames">
+        <h2>Canal MamoruSanGames</h2>
+        <p><b>Descrição</b></p>
+        <p>Fala nação, blz? Tá procurando um lugar pra assistir umas gameplays tops? Então por que você não vem conhecer nossas páginas?</p><br>
+        <h2>Links das redes socias</h2>
+        <div class="Links">
+          <button name="btn_Youtube" class="btn btn_Youtube">Youtube</button>
+          <button name="btn_Twitch" class="btn btn_Twitch">Twitch</button>
+          <button name="btn_Instagram" class="btn btn_Instagram">Instagram</button>
         </div>
-        <div class="Twitch" name="Link_Tw">
-          <button class="btn Twitch">Twitch</button>
-          <div id="Twitch">
-            <p><a href="https://www.twitch.tv/mamorusanyt/about">Link da Twitch</a></p>
+        <div class="info">
+          <div id="YouTube">
+            <p>Link do Youtube</p>
           </div>
-        </div>
-        <div class="Insta" name="Link_In">
-          <button class="btn Instagram">Instagram</button>
-          <div id="Instagram">
-            <p><a href="https://www.instagram.com/mamorusangames/?next=%2F">Instagram</a></p>
-          </div>
+          <div id="Twitch"></div>
+          <div id="Instagram"></div>
         </div>
       </div>
+      <div class="ComunaTech">
+        <h2>Canal ComunaTech</h2>
+      </div>
     </div>
-    <div class="footter"></div>
+    <div class="footer">
+      <h1>MS</h1>
+      <h4>Criação e Desenvolvimento</h4>
+    </div>
   </div>
 </body>
 </html>
